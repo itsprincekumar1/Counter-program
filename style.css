@@ -1,0 +1,24 @@
+#counter{
+    display: block;
+    text-align: center;
+    font-family: cursive;
+    font-size: 5em;
+}
+.btn-con{
+    text-align: center;
+}
+.buttons{
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    font-size: 1.5em;
+    margin: 10px 20px;
+    font-family: cursive;
+    background-color: rgb(107, 244, 139);
+    cursor: pointer;
+    transition: background-color 0.35s;
+}
+.buttons:hover{
+    background-color: rgb(100, 240, 65);
+}
